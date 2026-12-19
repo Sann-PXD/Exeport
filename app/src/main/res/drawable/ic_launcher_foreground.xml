@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- badan gamepad -->
+    <path
+        android:fillColor="#E01B24"
+        android:pathData="M32,38 Q32,32 38,32 L70,32 Q76,32 76,38 L76,52 Q76,58 70,58 L64,58 L60,52 L48,52 L44,58 L38,58 Q32,58 32,52 Z" />
+
+    <!-- d-pad -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,36 h3 v3 h3 v3 h-3 v3 h-3 v-3 h-3 v-3 h3 z" />
+
+    <!-- tombol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,40 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,45 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+
+    <!-- tulisan EXE -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M44,64 L38,64 L38,76 L44,76 M38,70 L43,70" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M48,64 L58,76 M58,64 L48,76" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M70,64 L64,64 L64,76 L70,76 M64,70 L69,70" />
+</vector>
